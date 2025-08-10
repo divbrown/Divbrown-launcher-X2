@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="manifest" href="manifest.json" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Divbrown Launcher X</title>
+</head>
+<body class="bg-gray-900 text-white font-sans min-h-screen">
+
+  <!-- Header -->
+  <header class="p-6 text-center">
+    <h1 class="text-3xl font-bold">Divbrown Launcher X</h1>
+    <p class="text-sm text-gray-400">Your hybrid mobile web launcher</p>
+  </header>
+
+  <!-- Launcher Grid -->
+  <main class="grid grid-cols-3 gap-6 px-6">
+    <div class="flex flex-col items-center bg-gray-800 p-4 rounded-lg shadow hover:scale-105 transition">
+      <div class="text-3xl mb-2">📱</div>
+      <span class="text-sm text-gray-300">Phone</span>
+    </div>
+    <div class="flex flex-col items-center bg-gray-800 p-4 rounded-lg shadow hover:scale-105 transition">
+      <div class="text-3xl mb-2">💬</div>
+      <span class="text-sm text-gray-300">Messages</span>
+    </div>
+    <div class="flex flex-col items-center bg-gray-800 p-4 rounded-lg shadow hover:scale-105 transition">
+      <div class="text-3xl mb-2">📷</div>
+      <span class="text-sm text-gray-300">Camera</span>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center text-xs text-gray-500 mt-12 mb-6">
+    &copy; 2025 Divbrown Launcher X
+  </footer>
+
+  <!-- Service Worker -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('service-worker.js')
+        .then(() => console.log('Service Worker registered'))
+        .catch(err => console.error('Service Worker error:', err));
+    }
+  </script>
+
+</body>
+</html>
